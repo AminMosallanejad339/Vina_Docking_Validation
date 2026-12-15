@@ -46,6 +46,12 @@ RMSD between the predicted pose and the crystal pose.
   - Acceptable: 1.5 <= RMSD < 2.0 Angstrom
   - Poor: RMSD >= 2.0 Angstrom
 
+
+The RMSD is defined as:
+
+$
+\text{RMSD} = \sqrt{\frac{1}{N} \sum_{i=1}^{N} \left\| \mathbf{r}_i^{\text{docked}} - \mathbf{r}_i^{\text{crystal}} \right\|^2}
+$
 ## 4. Results
 
 ### 4.1 Top poses
@@ -108,5 +114,6 @@ Initial docking analysis produced a pose with a reported RMSD of 0.194 Angstrom 
 | results/docking_log.txt | Binding energies |
 | results/rmsd_summary.txt | RMSD per pose |
 | figures/energy_vs_rmsd.png | Energy vs RMSD plot |
+
 
 
