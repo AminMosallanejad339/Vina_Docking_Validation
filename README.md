@@ -143,7 +143,9 @@ current Meeko/ProDy dependency chain on Linux.
 
 Primary validation metric:
 
-    RMSD = sqrt( (1/N) * sum( || r_i_docked - r_i_crystal ||^2 ) )
+$
+\text{RMSD} = \sqrt{\frac{1}{N} \sum_{i=1}^{N} \left\| \mathbf{r}_i^{\text{docked}} - \mathbf{r}_i^{\text{crystal}} \right\|^2}
+$
 
 Interpretation:
 
@@ -289,5 +291,7 @@ Amin Mosallanejad
 
 This project is released under the MIT License. See the LICENSE file for
 details.
+
+
 
 
