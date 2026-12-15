@@ -1,0 +1,17 @@
+﻿name: docking
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - openbabel
+  - rdkit
+  - pymol-open-source
+  - vina
+  - meeko
+  - gemmi
+  - biopython

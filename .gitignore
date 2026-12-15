@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Conda
+.conda/
+
+# Docking temp files
+*.log
+*.tmp
+*.pdbqt.tmp
+
+# Large data files (optional - remove if you want to track them)
+# data/*.pdb
+# results/*.pdbqt
+
+# OS files
+.DS_Store
+Thumbs.db
