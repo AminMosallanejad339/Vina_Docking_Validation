@@ -1,4 +1,5 @@
 ﻿# Vina Docking Validation
+![Poster](figures/Vina_Docking_Validation_Poster).
 
 ## Reproducible Molecular Docking Pipeline with AutoDock Vina
 
@@ -198,7 +199,6 @@ scoring function and geometric accuracy indicates that the pipeline is
 reliable for this system.
 
 ### Figures
-
 ![Energy vs RMSD](figures/energy_vs_rmsd.png)
 
 ![Overall pose](figures/overall_pose.png)
