@@ -1,5 +1,5 @@
 ﻿# Vina Docking Validation
-![Poster](figures/Vina_Docking_Validation_Poster).
+![Poster](figures/Vina_Docking_Validation_Poster.png).
 
 ## Reproducible Molecular Docking Pipeline with AutoDock Vina
 
