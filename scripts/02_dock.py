@@ -7,7 +7,7 @@ from pathlib import Path
 
 from vina import Vina
 
-ROOT = Path("/mnt/e/Projection/vina-docking-validation")
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 RESULTS = ROOT / "results"
 RESULTS.mkdir(parents=True, exist_ok=True)
