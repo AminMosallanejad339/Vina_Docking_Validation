@@ -134,7 +134,7 @@ current Meeko/ProDy dependency chain on Linux.
     04_visualize.pml -> PyMOL render: overall pose + binding site
         |
         v
-    Final Results   -> RMSD = 0.194 Angstrom (Excellent)
+    Final Results   -> reported RMSD = 0.194 Angstrom (preliminary and method-dependent)
 
 ---
 
