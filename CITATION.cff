@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "Vina Docking Validation"
+type: software
+authors:
+  - family-names: Mosallanejad
+    given-names: Amin
+    email: mosallanejadamin1400@gmail.com
+license: MIT
+repository-code: "https://github.com/AminMosallanejad339/Vina_Docking_Validation"
+keywords:
+  - molecular docking
+  - AutoDock Vina
+  - RMSD validation
+  - redocking
+  - molecular modeling
+  - reproducible workflow
+abstract: "A reproducible molecular redocking workflow using AutoDock Vina and the crystal structure 1S63, with pose comparison and RMSD-based evaluation. The reported computational score and RMSD are method-dependent and should not be interpreted as experimental binding evidence."
